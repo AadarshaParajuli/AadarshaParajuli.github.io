@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aadarshaparajuli.github.io/Billu-Portfolio/sitemap.xml
